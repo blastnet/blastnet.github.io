@@ -13,7 +13,7 @@ categories:
 - steady
 ---
 <div style="text-align: center;">
-    <img src="./assets/img/jhtdbfhit_re433.png" alt="Image 1" style="max-width: 100%;">
+    <img src="./assets/img/ico_jhtdbfhit_re433.png" alt="Forced HIT Re433" style="max-width: 100%;">
 </div>
 
 ## Description
@@ -30,11 +30,14 @@ For this machine-learning-oriented release, we subsampled the original JHTDB for
 
 For each of the sequential and random versions, there are two sub-versions of the data, snapshots separated by DNS simulation time step (fine) and 10 DNS time-steps (coarse).
 
+Original data: <a href="https://turbulence.idies.jhu.edu">Johns Hopkins Turbulence Database (JHTDB)</a>, distributed under the Open Data Commons Attribution (ODC-By) license. If you use this data, please cite the JHTDB as requested at <a href="https://turbulence.idies.jhu.edu/citing">turbulence.idies.jhu.edu/citing</a> (see .bib below).
+
 ## Quick Info
-* Contributors: Charles Meneveau
+* Contributors: Minping Wan, Shiyi Chen, Gregory Eyink, Charles Meneveau, Perry Johnson, Eric Perlman, Randal Burns, Yi Li, Alexander Szalay, Stephen Hamilton
 * N<sub>&#632;</sub> = 4
 * N<sub>x</sub> = 1024, N<sub>y</sub> = 1024, N<sub>z</sub> = 1024, N<sub>&#632;</sub> = 4
-* <a href="https://doi.org/10.7281/T1KK98XB">DOI</a>
+* <a href="https://doi.org/10.7281/T1KK98XB">DOI (dataset)</a>
+* <a href="https://turbulence.pha.jhu.edu/Forced_isotropic_turbulence.aspx">JHTDB page</a>
 * <a href="./assets/bib/jhtdbfhit_re433.bib">.bib</a>
 * <a href="./assets/bash/sub/jhtdbfhit_re433.sh">Download.sh</a><BR>
 

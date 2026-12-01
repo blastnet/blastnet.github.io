@@ -36,13 +36,16 @@ and pressure. Two versions of the dataset are provided:
 - **Random version** — 10 snapshots drawn at random (non-consecutive) times. This version is intended for tasks that benefit from diverse, decorrelated samples, such as single-frame reconstruction, statistical modeling,
   or generative learning.
 
+Original data: <a href="https://turbulence.idies.jhu.edu">Johns Hopkins Turbulence Database (JHTDB)</a>, distributed under the Open Data Commons Attribution (ODC-By) license. If you use this data, please cite the JHTDB as requested at <a href="https://turbulence.idies.jhu.edu/citing">turbulence.idies.jhu.edu/citing</a> (see .bib below).
 
 
 ## Quick Info
-* Contributors: Charles Meneveau
+* Contributors: Jason Graham, MyoungKyu Lee, Nicholas Malaya, Robert D. Moser, Gregory Eyink, Charles Meneveau, Kalin Kanov, Randal Burns, Alexander Szalay, IDIES Staff
 * N<sub>x</sub> = 2048, N<sub>y</sub> = 512, N<sub>z</sub> = 1536
 * N<sub>&#632;</sub> = 4
-* <a href="https://doi.org/10.1080/14685248.2015.1088656">DOI</a>
+* <a href="https://doi.org/10.7281/T10K26QW">DOI (dataset)</a>
+* <a href="https://doi.org/10.1080/14685248.2015.1088656">DOI (paper)</a>
+* <a href="https://turbulence.pha.jhu.edu/Channel_Flow.aspx">JHTDB page</a>
 * <a href="./assets/bib/jhtdbchannelflow.bib">.bib</a>
 * <a href="./assets/bash/sub/channel_flow_re1000.sh">Download.sh</a><BR> 
 

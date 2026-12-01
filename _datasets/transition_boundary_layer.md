@@ -30,12 +30,15 @@ For this machine-learning-oriented release, we subsampled the original JHTDB tra
   diverse, decorrelated samples, such as single-frame reconstruction, statistical modeling,
   or generative learning.
 
+Original data: <a href="https://turbulence.idies.jhu.edu">Johns Hopkins Turbulence Database (JHTDB)</a>, distributed under the Open Data Commons Attribution (ODC-By) license. If you use this data, please cite the JHTDB as requested at <a href="https://turbulence.idies.jhu.edu/citing">turbulence.idies.jhu.edu/citing</a> (see .bib below).
 
 ## Quick Info
-* Contributors: Charles Meneveau
+* Contributors: Jin Lee, Tamer Zaki
 * N<sub>&#632;</sub> = 4 + 3
 * N<sub>x</sub> = 3320, N<sub>y</sub> = 224, N<sub>z</sub> = 2048
-* <a href="https://doi.org/10.1007/s10494-013-9502-8">DOI</a>
+* <a href="https://doi.org/10.7281/T17S7KX8">DOI (dataset)</a>
+* <a href="https://doi.org/10.1007/s10494-013-9502-8">DOI (paper)</a>
+* <a href="https://turbulence.pha.jhu.edu/Transition_bl.aspx">JHTDB page</a>
 * <a href="./assets/bib/jhtdbtbl.bib">.bib</a>
 * <a href="./assets/bash/sub/jhtdbtbl.sh">Download.sh</a><BR>
 

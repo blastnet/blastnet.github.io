@@ -27,12 +27,15 @@ For this machine-learning-oriented release, we subsampled the original JHTDB for
   diverse, decorrelated samples, such as single-frame reconstruction, statistical modeling,
   or generative learning.
 
+Original data: <a href="https://turbulence.idies.jhu.edu">Johns Hopkins Turbulence Database (JHTDB)</a>, distributed under the Open Data Commons Attribution (ODC-By) license. If you use this data, please cite the JHTDB as requested at <a href="https://turbulence.idies.jhu.edu/citing">turbulence.idies.jhu.edu/citing</a> (see .bib below).
 
 ## Quick Info
-* Contributors: Charles Meneveau
+* Contributors: Hussein Aluie, Gregory Eyink, Ethan Vishniac, Shiyi Chen, Kalin Kanov, Randal Burns, Charles Meneveau, Alexander Szalay
 * N<sub>&#632;</sub> = 4 + 3
 * N<sub>x</sub> = 1024, N<sub>y</sub> = 1024, N<sub>z</sub> = 1024
-* <a href="https://doi.org/10.1038/nature12128">DOI</a>
+* <a href="https://doi.org/10.7281/T1930RBS">DOI (dataset)</a>
+* <a href="https://doi.org/10.1038/nature12128">DOI (paper)</a>
+* <a href="https://turbulence.pha.jhu.edu/Forced_MHD_turbulence.aspx">JHTDB page</a>
 * <a href="./assets/bib/jhtdbfmhd.bib">.bib</a>
 * <a href="./assets/bash/sub/jhtdbfmhd.sh">Download.sh</a><BR>
 
@@ -53,7 +56,7 @@ For this machine-learning-oriented release, we subsampled the original JHTDB for
         <td align="center">561</td>
         <td align="center">
         <div>
-        <a href="https://www.kaggle.com/datasets/blastnet/fmhd-dns-Re186-seq-p1">Kaggle<sub>1-6</sub></a>, <a href="./assets/json/jhtdb/fhitcoarse-dns-Re433-seq-p1-info.json">info.json<sub>1-6</sub></a>,
+        <a href="https://www.kaggle.com/datasets/blastnet/fmhd-dns-Re186-seq-p1">Kaggle<sub>1-6</sub></a>, <a href="./assets/json/jhtdb/fmhd-dns-Re186-seq-p1-info.json">info.json<sub>1-6</sub></a>,
         </div>
         <div>
         <a href="https://www.kaggle.com/datasets/blastnet/fmhd-dns-Re186-seq-p2">Kaggle<sub>7-12</sub></a>, <a href="./assets/json/jhtdb/fmhd-dns-Re186-seq-p2-info.json">info.json<sub>7-12</sub></a>,
@@ -73,7 +76,7 @@ For this machine-learning-oriented release, we subsampled the original JHTDB for
         <td align="center">281</td>
         <td align="center">
         <div>
-        <a href="https://www.kaggle.com/datasets/blastnet/fmhd-dns-Re186-rnd-p1">Kaggle<sub>1-6</sub></a>, <a href="./assets/json/jhtdb/fmhd-dns-Re186-rnd-p1-info.json">info.json<sub>1-7</sub></a>,
+        <a href="https://www.kaggle.com/datasets/blastnet/fmhd-dns-Re186-rnd-p1">Kaggle<sub>1-6</sub></a>, <a href="./assets/json/jhtdb/fmhd-dns-Re186-rnd-p1-info.json">info.json<sub>1-6</sub></a>,
         </div>
         <div>
         <a href="https://www.kaggle.com/datasets/blastnet/fmhd-dns-Re186-rnd-p2">Kaggle<sub>7-10</sub></a>, <a href="./assets/json/jhtdb/fmhd-dns-Re186-rnd-p2-info.json">info.json<sub>7-10</sub></a>,

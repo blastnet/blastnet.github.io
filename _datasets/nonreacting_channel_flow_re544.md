@@ -21,11 +21,11 @@ These snapshots are from a Direct Numerical Simulation (DNS) of incompressible t
 The numerical methods employ a Fourier-Galerkin approach in the streamwise and spanwise directions. The wall-normal direction is represented using a B-spline collocation method. Time advancement employs a low-storage implicit-explicit scheme based on third-order Runge-Kutta for nonlinear terms and Crank-Nicolson for viscous terms. Each snapshot captures the complete three-dimensional flow field including all three velocity components (u, v, w) at a given time.
 
 ## Quick Info
-* Contributors: Myoungkyu Lee
+* Contributors: MyoungKyu Lee
 * N<sub>x</sub> = 1536, N<sub>y</sub> = 384, N<sub>z</sub> = 1024
 * N<sub>&#632;</sub> = 4
 * <a href="https://doi.org/10.1017/jfm.2015.268">DOI</a>
-* <a href="./assets/bib/mklee2024.bib">.bib</a>
+* <a href="./assets/bib/mklee2015.bib">.bib</a>
 * <a href="./assets/bash/sub/channel_flow_re544.sh">Download.sh</a><BR> 
 
 ## Links to different cases

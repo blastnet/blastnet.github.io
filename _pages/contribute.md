@@ -119,7 +119,7 @@ We thank the following people for contributing and curating this network-of-data
 | [Cenk Gazen](https://www.linkedin.com/in/cenk-gazen-4717795) | Google |April 15 2025|
 | [Daniel Dotson](http://daniel.dotsoncentral.com) | Georgia Institute of Technology | September 8 2025|
 | [P.K Yeung](https://ae.gatech.edu/directory/person/pui-kuen-yeung) | Georgia Institute of Technology | September 8 2025|
-| [Myoungkyu Lee](https://www.me.uh.edu/faculty/lee-myoungkyu) | University of Houston| September 10 2025|
+| [MyoungKyu Lee](https://www.me.uh.edu/faculty/lee-myoungkyu) | University of Houston| September 10 2025|
 | [Zhang Yanqi](https://www.researchgate.net/profile/Zhang-Yanqi-6) | Kyoto University| October 2 2025|
 | [Jiangkuan Xing](https://www.sciencedirect.com/author/57193526093/jiangkuan-xing) | Kyoto University| October 2 2025|
 | [Ryoichi Kurose](http://www.tse.me.kyoto-u.ac.jp/members/kurose/kurose_e.php) | Kyoto University| October 2 2025|
