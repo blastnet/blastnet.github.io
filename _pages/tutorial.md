@@ -39,25 +39,61 @@ Tutorials for accessing data.
 
 ## Kaggle Command Line API
 
-In BLASTNet, we share our data with [Kaggle](https://www.kaggle.com/). Kaggle has released a terminal interface that lets you upload and download data in method suited for most scientific clusters. Go to the Kaggle API [GitHub](https://github.com/Kaggle/kaggle-api) for detailed instructions in their README.
+In BLASTNet, we share our data with [Kaggle](https://www.kaggle.com/). Kaggle has released a terminal interface that lets you upload and download data in method suited for most scientific clusters. Go to the Kaggle CLI [GitHub](https://github.com/Kaggle/kaggle-cli) for detailed instructions in their [documentation](https://github.com/Kaggle/kaggle-cli/blob/main/docs/README.md).
 
 ### Kaggle API Installation
 
-We will provide quick start instructions here to quickly share data on Kaggle. Pre-requisites: python3.
+We will provide quick start instructions here to quickly share data on Kaggle. Pre-requisites: Python 3.11 or newer.
 
-1. Install Kaggle API for python3
+1. Install (or upgrade) the Kaggle CLI for python3 and check its version:
 	```bash
-	pip install kaggle
+	pip install --upgrade kaggle
+	kaggle --version
 	```
+	API tokens require `kaggle` 1.8 or newer. **On Python 3.10 or older, pip installs `kaggle` 1.7.x without warning, and it only supports the [legacy credentials](#legacy-method-kagglejson).**
 2. Create a Kaggle account [here](https://www.kaggle.com/) with a valid `<username>`.
-3. Go to your account page `https://www.kaggle.com/<username>/account` and click on 'Create API Token' to download a `kaggle.json` file.
-4. Move the files to the default location and change the permissions:
+
+### Kaggle Authentication
+
+#### API Token (recommended)
+
+1. Go to your API settings page [https://www.kaggle.com/settings/api](https://www.kaggle.com/settings/api) and click on 'Generate New Token' under the 'API' section. Copy the token.
+2. Save the token to the default location and change the permissions:
 	```bash
-	mkdir ~/.kaggle
+	mkdir -p ~/.kaggle
+	vi ~/.kaggle/access_token  # paste token
+	chmod 600 ~/.kaggle/access_token
+	```
+	Alternatively, set it as an environment variable (e.g. in `~/.bashrc` or a job script):
+	```bash
+	export KAGGLE_API_TOKEN=<your_token>
+	```
+3. Check that it works:
+	```bash
+	kaggle datasets list -s blastnet
+	```
+	Use this command rather than a download to test your credentials: recent versions of `kaggle` can download public datasets without logging in, so a successful download does not confirm that your token works.
+4. Now you're ready to download and upload.
+
+**Notes:**
+* The token file is always read from `~/.kaggle/access_token`; `KAGGLE_CONFIG_DIR` does not change this. To keep the token elsewhere (e.g. `$HOME` is not mounted on compute nodes), set `KAGGLE_API_TOKEN` to the file path instead: `export KAGGLE_API_TOKEN=/path/to/access_token`. If that path does not exist, the CLI uses the path string itself as the token, which is then rejected as invalid (see below).
+* `KAGGLE_API_TOKEN` takes precedence over `~/.kaggle/access_token`, and both take precedence over a legacy `kaggle.json`. If `KAGGLE_API_TOKEN` is set, `~/.kaggle/access_token` is not read at all, even when the variable's token is rejected, so a stale `export` in `~/.bashrc` hides a valid token file.
+* An invalid or expired token is skipped without an error, so if a `kaggle.json` is also present, the CLI will silently fall back to it.
+* With `kaggle` 2.1.1 or newer, you can instead log in through your browser with `kaggle auth login`. On a remote machine without a browser, run `kaggle auth login --no-launch-browser`, open the printed link on your local machine, and paste the verification code back into the terminal.
+
+#### Legacy Method (kaggle.json)
+
+Kaggle still accepts the older username/key credentials. Use this method if you are limited to `kaggle` 1.7.x or older.
+
+1. Go to your API settings page [https://www.kaggle.com/settings/api](https://www.kaggle.com/settings/api) and, under 'Legacy API Credentials', click on 'Create Legacy API Key' to download a `kaggle.json` file.
+2. Move the file to the default location and change the permissions:
+	```bash
+	mkdir -p ~/.kaggle
 	mv kaggle.json ~/.kaggle/kaggle.json
 	chmod 600 ~/.kaggle/kaggle.json
 	```
-5. Now you're ready to download and upload.
+	Alternatively, set the `KAGGLE_USERNAME` and `KAGGLE_KEY` environment variables to the `username` and `key` values in `kaggle.json`.
+3. Now you're ready to download and upload.
 
 ### Kaggle Download
 
