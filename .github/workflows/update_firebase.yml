@@ -27,7 +27,6 @@ jobs:
       - name: Run Python script
         env:
           FIREBASE: ${{ secrets.FIREBASE }}
-          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
-          KAGGLE_KEY: ${{ secrets.KAGGLE_APIKEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_APIKEY }}
         run: python kaggle_json.py
 
